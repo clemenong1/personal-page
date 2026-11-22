@@ -425,7 +425,7 @@ export const projects: Project[] = [
 export const education: Education[] = [
   {
     school: 'National University of Singapore (NUS)',
-    degree: 'Bachelor of Computing (Honours) in Computer Science, Second Minor in Data Science',
+    degree: 'Bachelor of Computing (Honours) in Computer Science',
     dates: 'Aug 2024 – Aug 2027',
     note: 'Completing the 4-year degree in 3 years',
   },
