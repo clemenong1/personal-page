@@ -105,7 +105,7 @@ export const profile: Profile = {
   blurb: 'Software engineer and Computer Science undergraduate at NUS, drawn to distributed systems.',
   location: 'Singapore',
   coordinates: '1.35°N 103.82°E',
-  email: 'clemenojk28@gmail.com',
+  email: 'clemenong1@gmail.com',
   website: 'clemen.vercel.app',
   photo: '/images/profile-bg.jpg',
   greeting: "Hi, I'm Clemen.",
@@ -124,7 +124,7 @@ export const profile: Profile = {
   socials: [
     { kind: 'github', label: 'GitHub', url: 'https://github.com/clemenong1' },
     { kind: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/clemenong1' },
-    { kind: 'email', label: 'Email', url: 'mailto:clemenojk28@gmail.com' },
+    { kind: 'email', label: 'Email', url: 'mailto:clemenong1@gmail.com' },
   ],
 };
 
