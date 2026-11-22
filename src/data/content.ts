@@ -111,7 +111,7 @@ export const profile: Profile = {
   greeting: "Hi, I'm Clemen.",
   bio: [
     "I'm a Computer Science student at the National University of Singapore, completing the 4-year degree in 3 years.",
-    "I've had experience as a software engineer at PayPal, GovTech and UBS, where I worked on service migrations, CI and test automation, and AI engineering. Next, I'm joining Quantedge Capital as a software engineer intern.",
+    "I've had experience as a software engineer at PayPal, GovTech and UBS, where I worked on GCP, pipeline automation, and AI engineering.",
     "I am interested in AI with FinTech. I also love learning about distributed systems.",
   ],
   currently: 'Software Engineer @ PayPal',
@@ -130,16 +130,6 @@ export const profile: Profile = {
 
 /** Newest first. */
 export const experiences: Experience[] = [
-  {
-    id: 'quantedge',
-    role: 'Software Engineer Intern',
-    company: 'Quantedge Capital',
-    location: 'Singapore',
-    dates: 'Feb 2027',
-    upcoming: true,
-    bullets: ['Incoming software engineer intern.'],
-    tags: [],
-  },
   {
     id: 'binance',
     role: 'Software Engineer',
